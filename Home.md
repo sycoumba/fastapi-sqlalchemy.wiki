@@ -1,0 +1,1 @@
+https://towardsdatascience.com/fastapi-cloud-database-loading-with-python-1f531f1d438a
